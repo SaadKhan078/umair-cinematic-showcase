@@ -1,4 +1,7 @@
+import { useNavigate } from 'react-router-dom';
+
 const Projects = () => {
+  const navigate = useNavigate();
   const projects = [
     {
       id: 1,
@@ -153,7 +156,7 @@ const Projects = () => {
           <p className="text-xl text-muted-foreground mb-8 animate-fade-up delay-100">
             Let's bring your vision to life with professional video editing services.
           </p>
-          <button className="btn-hero animate-fade-up delay-200">
+          <button className="btn-hero animate-fade-up delay-200" onClick={() => navigate('/contact')}>
             Start Your Project
           </button>
         </div>

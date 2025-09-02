@@ -1,6 +1,9 @@
 import heroPortrait from "@/assets/hero-portrait.jpg";
+import { useNavigate } from "react-router-dom";
 
 const Index = () => {
+  const navigate = useNavigate();
+  
   const socialLinks = [
     { name: 'LinkedIn', href: '#', icon: '💼' },
     { name: 'YouTube', href: '#', icon: '📺' },
@@ -27,10 +30,10 @@ const Index = () => {
               </div>
               
               <div className="flex flex-wrap gap-4">
-                <button className="btn-hero">
+                <button className="btn-hero" onClick={() => navigate('/projects')}>
                   View My Work
                 </button>
-                <button className="btn-ghost">
+                <button className="btn-ghost" onClick={() => navigate('/contact')}>
                   Get in Touch
                 </button>
               </div>
@@ -117,7 +120,10 @@ const Index = () => {
                       {project.category}
                     </div>
                     <h3 className="mb-3">{project.title}</h3>
-                    <button className="text-primary hover:text-primary/80 transition-colors text-sm font-medium">
+                    <button 
+                      className="text-primary hover:text-primary/80 transition-colors text-sm font-medium"
+                      onClick={() => navigate('/projects')}
+                    >
                       View Project →
                     </button>
                   </div>
@@ -127,7 +133,7 @@ const Index = () => {
           </div>
 
           <div className="text-center mt-12">
-            <button className="btn-hero animate-fade-up delay-300">
+            <button className="btn-hero animate-fade-up delay-300" onClick={() => navigate('/projects')}>
               View All Projects
             </button>
           </div>
@@ -176,10 +182,10 @@ const Index = () => {
             Let's bring your vision to life with professional video editing that tells your story.
           </p>
           <div className="flex flex-wrap gap-4 justify-center animate-fade-up delay-200">
-            <button className="btn-hero">
+            <button className="btn-hero" onClick={() => navigate('/contact')}>
               Start Your Project
             </button>
-            <button className="btn-ghost">
+            <button className="btn-ghost" onClick={() => navigate('/projects')}>
               View Portfolio
             </button>
           </div>

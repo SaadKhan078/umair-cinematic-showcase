@@ -1,4 +1,8 @@
+import { useNavigate } from 'react-router-dom';
+
 const Services = () => {
+  const navigate = useNavigate();
+
   const services = [
     {
       icon: '🎬',
@@ -134,7 +138,7 @@ const Services = () => {
                 
                 <div className="flex items-center justify-between">
                   <span className="font-semibold text-primary">{service.price}</span>
-                  <button className="btn-ghost">
+                  <button className="btn-ghost" onClick={() => navigate('/contact')}>
                     Learn More
                   </button>
                 </div>
@@ -188,7 +192,7 @@ const Services = () => {
                   ))}
                 </div>
                 
-                <button className={pkg.popular ? 'btn-hero w-full' : 'btn-ghost w-full'}>
+                <button className={pkg.popular ? 'btn-hero w-full' : 'btn-ghost w-full'} onClick={() => navigate('/contact')}>
                   Choose Package
                 </button>
               </div>
