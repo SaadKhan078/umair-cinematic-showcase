@@ -95,7 +95,7 @@ const Index = () => {
             ].map((project, index) => (
               <div
                 key={project.title}
-                className={`project-item animate-fade-up delay-${index * 100}`}
+                className={`group project-item animate-fade-up delay-${index * 100}`}
               >
                 <div className="card-cinematic overflow-hidden">
                   <div className="aspect-video bg-gradient-to-br from-muted to-accent relative">

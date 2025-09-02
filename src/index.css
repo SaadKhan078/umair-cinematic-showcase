@@ -143,7 +143,7 @@
 
   /* Project Grid */
   .project-item {
-    @apply relative group overflow-hidden rounded-xl;
+    @apply relative overflow-hidden rounded-xl;
     @apply transition-all duration-500 ease-out;
     @apply hover:scale-105;
   }

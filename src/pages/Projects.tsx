@@ -87,7 +87,7 @@ const Projects = () => {
             {projects.map((project, index) => (
               <div
                 key={project.id}
-                className={`project-item animate-fade-up delay-${index * 100}`}
+                className={`group project-item animate-fade-up delay-${index * 100}`}
               >
                 <div className="card-cinematic overflow-hidden">
                   {/* Project Thumbnail Placeholder */}
